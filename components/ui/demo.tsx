@@ -17,10 +17,10 @@ export function SplineSceneBasic() {
       />
 
       {/* Left content */}
-      <div className="flex-1 p-8 relative z-10 flex flex-col justify-center">
+      <div className="flex-1 p-12 md:p-16 lg:p-20 relative z-10 flex flex-col justify-center">
 
         {/* Primary headline */}
-        <h1 className="text-4xl md:text-7xl font-bold bg-clip-text text-transparent
+        <h1 className="text-6xl md:text-8xl font-bold bg-clip-text text-transparent
           bg-gradient-to-b from-neutral-50 to-neutral-400">
           Mytosis AI
         </h1>
@@ -31,19 +31,19 @@ export function SplineSceneBasic() {
         </p>
 
         {/* Body copy — third priority, smaller, dimmer */}
-        <p className="mt-6 text-neutral-500 text-sm max-w-sm leading-relaxed">
+        <p className="mt-6 text-neutral-500 text-sm max-w-xs leading-relaxed">
           Missed calls become Booking.com reservations. OTA commissions
           consume margins you can&apos;t recover. Front desks handle everything —
           and fail everything simultaneously.
         </p>
 
-        <p className="mt-2 text-neutral-400 text-sm max-w-sm font-medium">
+        <p className="mt-2 text-neutral-400 text-sm max-w-xs font-medium">
           Mytosis installs AI voice and chat agents that stop the bleed.
         </p>
 
         {/* Floating premium CTA */}
         <div className="mt-10">
-          <button className="
+          <a href="#contact" className="
             group relative inline-flex items-center gap-2
             px-6 py-3 text-sm font-medium text-white
             rounded-full
@@ -59,15 +59,13 @@ export function SplineSceneBasic() {
             <span className="transition-transform duration-300 group-hover:translate-x-1">
               &rarr;
             </span>
-          </button>
+          </a>
 
-          <button className="
-            ml-6 text-sm text-neutral-500
-            hover:text-neutral-300
-            transition-colors duration-200
-          ">
+          <a href="#roi" className="ml-6 text-sm text-neutral-500 hover:text-neutral-300
+            transition-colors duration-200 border-none outline-none bg-transparent
+            p-0 cursor-pointer inline-block">
             See the math &darr;
-          </button>
+          </a>
         </div>
 
         {/* Stat strip */}
@@ -100,7 +98,7 @@ export function SplineSceneBasic() {
       </div>
 
       {/* Right content */}
-      <div className="flex-1 relative min-h-[320px] md:min-h-0" aria-hidden="true">
+      <div className="relative h-[400px] md:h-auto md:flex-1" aria-hidden="true">
         <SplineScene
           scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
           className="w-full h-full"
